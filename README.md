@@ -68,3 +68,7 @@ powershell -ExecutionPolicy Bypass -File "$HOME\FaceUnlock\uninstall_agent.ps1"
 - 从按键到发出解锁信号约 1～2 秒，主要是摄像头的启动时间。
 
 运行日志在 `$HOME\FaceUnlock\agent.log`。
+
+## 许可证
+
+本项目代码使用 [MIT 许可证](LICENSE)。人脸模型从 [OpenCV Zoo](https://github.com/opencv/opencv_zoo) 下载，遵循各自的许可证。
