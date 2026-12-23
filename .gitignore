@@ -1,0 +1,11 @@
+# 人脸特征数据，绝不能上传
+faces/
+*.npy
+
+*.log
+*.log.*
+.venv/
+__pycache__/
+models/
+build/
+*.zip
